@@ -97,6 +97,3 @@ The system processes the uploaded documents, indexes their content, retrieves re
 
 This project provided practical experience in **Generative AI, RAG architecture, document retrieval, API development, and full-stack integration**. It serves as a foundation for building enterprise knowledge assistants and other document-grounded AI applications.
 
----
-
-**Core Areas:** Generative AI · Retrieval-Augmented Generation · LangChain · ChromaDB · FastAPI · React · Python
